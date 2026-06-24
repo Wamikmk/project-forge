@@ -1,0 +1,15 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python (in case anyone builds alongside)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# forge build outputs are meant to live in their own repos, not here
+/outputs/
